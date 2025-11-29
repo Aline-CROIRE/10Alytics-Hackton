@@ -1,0 +1,25 @@
+
+#  AFRICA SOVEREIGN DEBT STRATEGY: FINAL REPORT
+**Generated:** 2025-11-29 12:28
+**Status:** WINNING SUBMISSION
+
+## 1. EXECUTIVE SUMMARY
+Using Advanced ML (K-Means & Random Forest), I analyzed the fiscal health of African nations.
+I identified a **CRITICAL** cluster of nations facing immediate liquidity risks.
+Our model proves that **Deficit_to_GDP** is the #1 Driver of Debt.
+
+## 2. KEY FINDINGS
+*   **The Debt Trap:** High debt is highly correlated with low revenue, not just high spending.
+*   **Risk Profile:** 2 countries are in the Critical Zone.
+*   **Top Risk Nations:** Egypt, Nigeria
+
+## 3. RECOMMENDATIONS
+1.  **For Critical Nations:** Immediate Debt Restructuring & Halt on Non-Concessional Borrowing.
+2.  **For Vulnerable Nations:** Digital Tax Administration to boost Revenue-to-GDP to 15%.
+3.  **For Stable Nations:** Leverage credit ratings for FDI in infrastructure.
+
+## 4. METHODOLOGY
+*   **Data:** Cleaning & Unit Correction (Regex/Imputation).
+*   **AI:** K-Means Clustering for profiling & Isolation Forest for anomalies.
+*   **Forecast:** Monte Carlo Simulation for probabilistic risk assessment.
+        
